@@ -1,9 +1,17 @@
 /* Root & Global Resets */
 :root {
-	color-scheme: light;
-	--light-color: #ebebec;
-	--dark-color: #161618;
-	--accent-color: #ff4314;
+    color-scheme: light;
+
+    /* Colors */
+    --color-light: #ebebec;
+    --color-dark: #161618;
+    --color-accent: #ff4314;
+    --color-placeholder: #333333;
+
+    /* Typography */
+    --font-family-base: "Roboto Mono", Sarabun, Arial, sans-serif;
+    --font-family-display: "Space Grotesk", "Roboto Mono", sans-serif;
+
 	--spacing-outer: clamp(1rem, 5vw, 2rem);
 }
 
@@ -14,11 +22,11 @@
 }
 
 body {
-	font-family: "Roboto Mono", Sarabun, Arial, sans-serif;
+	font-family: var(--font-family-base);
 	font-size: 1rem;
 	padding: var(--spacing-outer);
-	background-color: light-dark(var(--light-color), var(--dark-color));
-	color: light-dark(var(--dark-color), var(--light-color));
+	background-color: light-dark(var(--color-light), var(--color-dark));
+	color: light-dark(var(--color-dark), var(--color-light));
 	line-height: 1.5;
 }
 
@@ -46,7 +54,7 @@ p {
 }
 
 a {
-	color: var(--accent-color);
+	color: var(--color-accent);
 	text-decoration: none;
 }
 
@@ -118,7 +126,7 @@ nav ul {
 	gap: 1.5rem;
 	margin-bottom: 2rem;
 	/*margin-bottom: 4rem;*/
-	/*border-bottom: 1px solid var(--dark-color);*/
+	/*border-bottom: 1px solid var(--color-dark);*/
 	/*padding-bottom: 2rem;*/
 }
 
@@ -135,7 +143,7 @@ nav ul {
 	width: 100%;
 	aspect-ratio: 16 / 9;
 	object-fit: cover;
-	background-color: #333; /* Placeholder for loading */
+	background-color: var(--color-placeholder); /* Placeholder for loading */
 }
 
 .flex {
