@@ -1,0 +1,17 @@
+---
+import { Font } from "astro:assets";
+import "../styles/global.css";
+
+const {title} = Astro.props;
+---
+
+<head>
+	<Font cssVariable="--font-space-grotesk" preload/>
+	<Font cssVariable="--font-roboto-mono" preload/>
+	<meta charset="utf-8" />
+	<link rel="icon" type="image/svg+xml" href="/favicon.png" />
+	<link rel="icon" href="/favicon.png" />
+	<meta name="viewport" content="width=device-width" />
+	<meta name="generator" content={Astro.generator} />
+	<title>{title} | FUNCTIAL.</title>
+</head>

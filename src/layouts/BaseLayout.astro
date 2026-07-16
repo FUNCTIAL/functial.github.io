@@ -1,0 +1,18 @@
+---
+import { Font } from "astro:assets";
+
+import Head from "../components/Head.astro";
+import Sidebar from "../components/Sidebar.astro";
+
+const { title } = Astro.props;
+---
+
+<Head title={title} />
+<html>
+	<body>
+		<Sidebar />
+		<main>
+			<slot />
+		</main>
+	</body>
+</html>
