@@ -1,0 +1,80 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+const title = "Language Swapper";
+---
+
+<html lang="en">
+	<BaseLayout title={title}>
+		<div class="swapper">
+			<h1>Language Swapper</h1>
+			<textarea id="Input" placeholder="What did you type?" autofocus
+			></textarea>
+			<div class="swap-buttons">
+				<button id="btn-th-en">ก → A</button>
+				<button id="btn-en-th">A → ก</button>
+				<button id="btn-swap">A ↔ ก </button>
+			</div>
+			<textarea
+				id="Output"
+				placeholder="Swapped output (Thai-English)"
+				readonly></textarea>
+			<button id="btn-copy">Copy Text</button>
+		</div>
+
+		<style>
+			main {
+			}
+
+			.swapper {
+				width: 80%;
+				display: flex;
+				flex-direction: column;
+				gap: 16px;
+				justify-self: center;
+			}
+
+			.swap-buttons {
+				display: flex;
+				justify-content: center;
+				gap: 64px;
+			}
+
+			textarea {
+				width: 100%;
+				padding: 1em;
+				height: 16em;
+				min-height: 128px;
+				resize: vertical;
+				font-size: 16px;
+			}
+
+			button {
+				background-color: var(--color-accent);
+				border: 2px solid var(--color-accent);
+				border-radius: 32px;
+				color: white;
+				padding: 16px 32px;
+				text-align: center;
+				text-decoration: none;
+				font-size: 16px;
+				font-family: Sarabun;
+				font-weight: bold;
+				user-select: none;
+				transition-duration: 0.2s;
+			}
+
+			button:hover {
+				background-color: white;
+				color: var(--color-accent);
+				border: 2px solid var(--color-accent);
+				cursor: pointer;
+			}
+
+			button:active {
+				transform: scale(.9);
+			}
+		</style>
+
+		<script src="../scripts/ThaiEngSwapper.js"></script>
+	</BaseLayout>
+</html>

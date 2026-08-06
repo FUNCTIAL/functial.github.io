@@ -1,8 +1,10 @@
+@import "sidebar.css";
+
 :root {
 	color-scheme: light;
 
 	/* Colors */
-	--color-light: #ebebec;
+	--color-background: #f1eeec;
 	--color-dark: #161618;
 	--color-accent: #ff4314;
 	--color-placeholder: #333333;
@@ -22,11 +24,9 @@
 
 body {
 	font-family: var(--font-family-base);
+	background-color: var(--color-background);
+	color: var(--color-dark);
 	display: flex;
-	background-color: #F1EEEC;
-	/*background-color: light-dark(var(--color-light), var(--color-dark));
-	color: light-dark(var(--color-dark), var(--color-light));
-	line-height: 1.5;*/
 }
 
 h1 {
@@ -34,63 +34,10 @@ h1 {
 }
 
 p {
-	font-family: var(--font-family-base);
-	margin-bottom: 2em;
-}
-
-a {
-	color: var(--color-accent);
-	text-decoration: none;
-}
-
-a:hover {
-	/*text-decoration: underline;*/
-	/*text-decoration: wavy underline;*/
-	background-color: var(--color-accent);
-	color: var(--color-light);
-	padding: 4px 0px;
-	/*opacity: 0.8;*/
+	margin: 1em 0 2em;
 }
 
 main {
 	padding: 2em;
-}
-
-.sidebar {
-	display: flex;
-	flex-direction: column;
-	justify-content: space-between;
-	position: sticky;
-	top: 0;
-	height: 100vh;
-	padding: 2em;
-}
-
-.site-title {
-	font-family: var(--font-family-display);
-	font-weight: bold;
-	font-size: 2.4em;
-	margin-bottom: 1em;
-}
-
-.site-title a {
-	/*font-family: "Space Grotesk", "Roboto Mono", sans-serif;*/
-	/*font-size: 1.2em;*/
-	font-weight: bold;
-	color: inherit;
-	/*display: inline-block;*/
-}
-
-.site-title .logo {
-	display: block;
-	width: 1.5em;
-	height: auto;
-}
-
-.navigation {
-	display: flex;
-	flex-direction: column;
-	gap: 0.5em;
-	margin: 0.5em 0;
-	line-height: 1.5em;
+	width: 100%;
 }

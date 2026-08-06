@@ -27,3 +27,14 @@ import Contact from "../components/Contact.astro";
 		<Contact />
 	</div>
 </div>
+
+<script>
+	import { gsap } from "../lib/gsap";
+
+	gsap.from(".sidebar a", {
+		opacity: 0,
+		duration: 1,
+		stagger: 0.1,
+		ease: "expo.out",
+	});
+</script>
