@@ -3,7 +3,19 @@ import Navigation from "../components/Navigation.astro";
 import Contact from "../components/Contact.astro";
 ---
 
-<div class="sidebar">
+<button
+	class="drawer-toggle"
+	type="button"
+	aria-label="Toggle navigation"
+	aria-controls="sidebar-drawer"
+	aria-expanded="false"
+>
+	☰
+</button>
+
+<div class="drawer-backdrop" aria-hidden="true"></div>
+
+<aside id="sidebar-drawer" class="sidebar">
 	<div class="sidebar-top">
 		<div class="site-title">
 			<a href="/"
@@ -26,7 +38,7 @@ import Contact from "../components/Contact.astro";
 	<div class="sidebar-bottom">
 		<Contact />
 	</div>
-</div>
+</aside>
 
 <script>
 	import { gsap } from "../lib/gsap";
@@ -36,5 +48,37 @@ import Contact from "../components/Contact.astro";
 		duration: 1,
 		stagger: 0.1,
 		ease: "expo.out",
+	});
+
+	const toggle = document.querySelector<HTMLButtonElement>(".drawer-toggle");
+	const sidebar = document.querySelector<HTMLElement>(".sidebar");
+	const backdrop = document.querySelector<HTMLElement>(".drawer-backdrop");
+
+	function setDrawer(open: boolean) {
+		sidebar?.classList.toggle("is-open", open);
+		backdrop?.classList.toggle("is-open", open);
+		document.body.classList.toggle("drawer-open", open);
+		toggle?.setAttribute("aria-expanded", String(open));
+		if (toggle) toggle.textContent = open ? "✕" : "☰";
+	}
+
+	toggle?.addEventListener("click", () => {
+		const isOpen = sidebar?.classList.contains("is-open") ?? false;
+		setDrawer(!isOpen);
+	});
+
+	backdrop?.addEventListener("click", () => setDrawer(false));
+
+	sidebar?.querySelectorAll("a").forEach((link) => {
+		link.addEventListener("click", () => setDrawer(false));
+	});
+
+	document.addEventListener("keydown", (e) => {
+		if (e.key === "Escape") setDrawer(false);
+	});
+
+	const mobileQuery = window.matchMedia("(max-width: 600px)");
+	mobileQuery.addEventListener("change", (e) => {
+		if (!e.matches) setDrawer(false);
 	});
 </script>
