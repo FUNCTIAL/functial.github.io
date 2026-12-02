@@ -38,6 +38,17 @@ p {
 }
 
 main {
+	flex: 1;
+	min-width: 0;
 	padding: 2em;
-	width: 100%;
+}
+
+img,
+iframe {
+	max-width: 100%;
+	display: block;
+}
+
+img {
+	height: auto;
 }

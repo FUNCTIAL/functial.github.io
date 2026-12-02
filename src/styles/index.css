@@ -1,0 +1,85 @@
+h1 {
+	margin-bottom: 2rem;
+	font-weight: normal;
+}
+
+h2 {
+	font-size: clamp(1.25rem, 4vw, 2rem);
+}
+
+a {
+	color: var(--accent-color);
+	color: var(--color-accent);
+	text-decoration: none;
+}
+
+#about {
+	margin-bottom: 2rem;
+}
+
+#projects {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+}
+
+.project-card {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+}
+
+.project-card.reverse {
+	flex-direction: row-reverse;
+}
+
+.project-card > .project-image,
+.project-description {
+	flex: 1 1 0;
+	min-width: 0;
+}
+
+img.project-image {
+	width: 100%;
+	height: auto;
+	object-fit: cover;
+}
+
+iframe.project-image {
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	border: 0;
+}
+
+/* Google Drive preview iframe */
+.iframe-container {
+	width: 100%;
+}
+
+.responsive-iframe {
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	border: 0;
+}
+
+/* Bottom image gallery */
+.gallery {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 1rem;
+}
+
+/* Stack cards vertically on smaller screens */
+@media (max-width: 800px) {
+	.project-card,
+	.project-card.reverse {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.project-card > .project-image,
+	.project-description {
+		flex: none;
+		width: 100%;
+	}
+}

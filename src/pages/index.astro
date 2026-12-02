@@ -1,16 +1,179 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import "../styles/index.css";
 const title = "Teerathad U.";
 ---
 
 <html lang="en">
 	<BaseLayout title={title}>
-		<header class="about">
-		<p>
-			Hi! I'm Folk, a designer with an interest in personal
-			knowledge management, technology, and retro games.
-		</p>
-		<p>Currently studying Creative Technology @MUIC</p>
+		<header id="about">
+			<h1>
+				Hi! I'm Folk, a designer with an interest in personal knowledge
+				management, technology, and retro games.
+			</h1>
+			<h1>
+				Currently studying <br />
+				<a href="https://muic.mahidol.ac.th/en/programs/creative-technology/major/major-in-creative-technology/">
+					Creative Technology@MUIC
+				</a>
+			</h1>
 		</header>
+		<section id="projects">
+			<h2>Projects</h2>
+			<div class="project-card">
+				<a
+					href="https://www.behance.net/gallery/199214095/Readalot-Book-and-Progress-Tracker"
+					class="project-image"
+				>
+					<img
+						class="project-image"
+						src="https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/274aca199214095.664de275b136b.png"
+						alt="Project: Readalot"
+					/>
+				</a>
+				<div class="project-description">
+					<h3>
+						<a href="https://www.behance.net/gallery/199214095/Readalot-Book-and-Progress-Tracker">
+							Readalot | Book and Progress Tracker
+						</a>
+					</h3>
+					<p>
+						An app for tracking books and reading progress, so you
+						don’t buy the same book twice or forget where you
+						stopped reading.
+					</p>
+				</div>
+			</div>
+			<div class="project-card reverse">
+				<a
+					href="https://www.behance.net/gallery/202967841/Crafts-by-Double-A"
+					class="project-image"
+				>
+					<img
+						class="project-image"
+						src="https://mir-s3-cdn-cf.behance.net/project_modules/max_632_webp/464aa5202967841.668ee73e998f1.png"
+						alt="Project: Crafts"
+					/>
+				</a>
+				<div class="project-description">
+					<h3>
+						<a href="https://www.behance.net/gallery/202967841/Crafts-by-Double-A">
+							Crafts | For origami lovers
+						</a>
+					</h3>
+					<p>
+						An app to explore paper-based projects. Designed to
+						encourage the adoption of Double A's Fastprint and
+						Delivery service.
+					</p>
+				</div>
+			</div>
+			<div class="project-card">
+				<a
+					href="https://ai.studio/apps/drive/1tPOCxGIvdpol6a84y7rYJoE8vcwCUBaL"
+					class="project-image"
+				>
+					<img
+						class="project-image"
+						src="assets/sortit.png"
+						alt="Project: Sort.IT"
+					/>
+				</a>
+				<div class="project-description">
+					<h3>
+						<a href="https://ai.studio/apps/drive/1tPOCxGIvdpol6a84y7rYJoE8vcwCUBaL">
+							Sort.IT | AI-Assisted Waste Sorting Application
+						</a>
+					</h3>
+					<p>
+						an AI-assisted mobile web application to guide correct
+						disposal decisions.
+					</p>
+				</div>
+			</div>
+			<div class="project-card reverse">
+				<a
+					href="https://company-269074.frontify.com/d/eJ3jfbBduuY6"
+					class="project-image"
+				>
+					<img
+						class="project-image"
+						src="https://cdn-assets-cloud.frontify.com/s3/frontify-cloud-files-us/eyJwYXRoIjoiZnJvbnRpZnlcL2ZpbGVcL1R6Nk11bnlKZ1BrMkV6Qkp5OVVVLnBuZyJ9:frontify:MNKQRpu9n7RG1QtK-DgJsqPHcociGSTsdjHBoq6JUFA?width=2400"
+						alt="Project: QUOS"
+					/>
+				</a>
+				<div class="project-description">
+					<h3>
+						<a href="https://company-269074.frontify.com/d/eJ3jfbBduuY6">
+							QUOS BOOKS | Branding
+						</a>
+					</h3>
+					<p>
+						a book publisher that makes high-quality non-fiction
+						affordable and irresistible.
+					</p>
+				</div>
+			</div>
+
+			<div class="project-card">
+				<iframe
+					title="Isometric Study Room"
+					frameborder="0"
+					allowfullscreen
+					mozallowfullscreen="true"
+					webkitallowfullscreen="true"
+					allow="autoplay; fullscreen; xr-spatial-tracking"
+					xr-spatial-tracking
+					execution-while-out-of-viewport
+					execution-while-not-rendered
+					web-share
+					src="https://sketchfab.com/models/03b1084cc0324173af5288cb5e74d6bb/embed"
+					class="project-image"
+				>
+					</iframe>
+				<iframe
+					title="Pokémon Emerald - Player's Bedroom"
+					frameborder="0"
+					allowfullscreen
+					mozallowfullscreen="true"
+					webkitallowfullscreen="true"
+					allow="autoplay; fullscreen; xr-spatial-tracking"
+					xr-spatial-tracking
+					execution-while-out-of-viewport
+					execution-while-not-rendered
+					web-share
+					src="https://sketchfab.com/models/ef27d628e1bd49e2a1defa3f7f472a23/embed"
+					class="project-image"
+				>
+					</iframe>
+				<div class="project-description">
+					<h3>
+						<a href="https://sketchfab.com/functial">
+							Isometric Room
+						</a>
+					</h3>
+					<p>
+						3D Model built in Blender for Computer Animation class.
+					</p>
+				</div>
+			</div>
+			<div class="project-card iframe-container">
+				<iframe
+					class="responsive-iframe"
+					src="https://drive.google.com/file/d/1Ua0UGdFNAYDl0vFmCUg-hiYviRrw2Gh-/preview"
+				></iframe>
+			</div>
+			<div class="gallery">
+				<img class="project-image" src="assets/adventure.png" />
+				<img
+					class="project-image"
+					src="assets/24T3RecruitmentPost4.png"
+				/>
+				<img
+					class="project-image"
+					src="assets/24T3SecondRecruitmentPost.png"
+				/>
+			</div>
+		</section>
 	</BaseLayout>
 </html>
