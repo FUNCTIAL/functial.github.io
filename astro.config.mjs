@@ -17,5 +17,5 @@ export default defineConfig({
 			weights: ["300 700"],
 		},
 	],
-	site: 'https://functial.in.th',
+	site: 'https://functial.com',
 });
